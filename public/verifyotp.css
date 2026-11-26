@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #373B70;
+    min-height: 100vh;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.name{
+  width:100%;
+  height:5%;
+  border-width: 3px;
+  border-style: solid;
+  border-color: #6167cb;
+  border-top:none;
+  border-left: none;
+  border-right: none;
+  padding: 10px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.verifyotp {
+    width: 35%;
+    min-height: 400px;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    color: white;
+    padding: 3%;
+}
+
+p {
+    color: antiquewhite;
+}
+
+a{
+  text-decoration: none;
+  color: #8ACFF8;
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.otp{
+  display:flex;
+  height:60px;
+  width:100%;
+  gap:7px;
+}
+
+.num{
+  height:50px;
+  width: 70px;
+  border-width: 3px;
+  border-radius: 8px;
+  border-style: solid;
+
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .verifyotp {
+        width: 90%;
+        min-height: 350px;
+        padding: 20px;
+    }
+
+    .otp-boxes {
+        gap: 7px;
+    }
+
+    .otp-digit {
+        width: 42px;
+        height: 48px;
+    }
+    
+}
+
+.otp-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.otp-digit {
+    width: 48px;
+    height: 55px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    outline: none;
+}
+
+.otp-digit:focus {
+    border: 2px solid #373B70;
+    box-shadow: 0 0 5px rgba(55, 59, 112, 0.3);
+}
+
+

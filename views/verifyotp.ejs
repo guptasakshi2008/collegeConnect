@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="/verifyotp.css" rel="stylesheet">
+  <title>Reset pasword</title>
+</head>
+<body>
+    <div class="name"><h4>🎓 CampusConnect </h4></div>
+  <div class="verifyotp">
+    <h1>Verify Your Email</h1>
+    <p>We've sent a 6-digit verification code to your registered mail address</p>
+    <p style="text-align: left;">Enter OTP</p>
+   <form action="/verifyotp" method="POST" id="otpForm">
+
+    <div class="otp-boxes">
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+        <input type="text" maxlength="1" class="otp-digit" inputmode="numeric" required>
+    </div>
+  ```<input type="hidden" name="otp" id="finalOtp">
+        <button type="submit" class="btn btn-primary">Verify OTP</button>
+        </form>
+    <BR>
+      <p>Didn't receive the code? <a href="/forgetPassword">Resend OTP</a>  </p>
+    <a href="/forgetPassword">Back to Forgot Password</a>
+  </div>
+  <script src="/verifyotp.js" ></script>
+</body>
+</html>
